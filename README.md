@@ -24,9 +24,12 @@ Nothing runs yet. The project is at the design stage, and the design is being wr
 
 Proofs are written in [Logos](https://logoslang.dev), a language in which a program, its types and its proofs share one structure. Its proof checker is specified and not yet built; [LogosLang](https://github.com/ThobiasKnudsen/LogosLang) has the state of it.
 
+## Kaspa
+
+Veritas runs on top of [Kaspa](https://kaspa.org), a proof-of-work chain whose base layer can lock coins under covenants and check zero-knowledge proofs.
+
 ## Open questions
 
-- Where the network runs: on top of Kaspa, as a fork of it, or elsewhere.
 - How the importance of a claim is measured, so that rewards scale with it.
 - What, if anything, backs the currency at the start.
 - How good and bad are defined as axioms. The working answer: good is what increases existence and bad is what decreases it, and how much is argued with evidence, as in law.
